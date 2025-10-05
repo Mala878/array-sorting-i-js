@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Java script array sort</h1>
+    <button onclick="ascending()">ascending</button>
+    <button onclick="descending()">descending</button>
+    <script>
+        var points=[3,6,8,1,7]
+        document.write(points)
+        function ascending(){points.sort(function (a,b){return a-b})
+    document.write(points)}
+     function descending() {
+            points.sort(function (a, b) { return b-a })
+            document.write(points)
+        }
+    </script>
+</body>
+</html>
